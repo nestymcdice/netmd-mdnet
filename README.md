@@ -1,4 +1,3 @@
-# netmd-mdnet
 # NetMD / MDnet
 
 Doctors-only platform with member dashboard and a separate linked EMR for clean clinic workflow.
